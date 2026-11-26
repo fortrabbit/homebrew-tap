@@ -5,13 +5,13 @@
 class Frbit < Formula
   desc "Command-line interface for the fortrabbit public API"
   homepage "https://github.com/fortrabbit/frbit-cli"
-  version "1.22.0"
+  version "1.23.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.22.0/frbit_macOS_Intel.tar.gz"
-      sha256 "1a7ae86ce9593d292b2c462dc09e83042c8e2435012b531be1c20520fc1a2f5c"
+      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.23.0/frbit_macOS_Intel.tar.gz"
+      sha256 "6560df90d80f05eec26573542d66c6576b0733d8283531233319e75739eaced7"
 
       define_method(:install) do
         bin.install "frbit"
@@ -19,8 +19,8 @@ class Frbit < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.22.0/frbit_macOS_AppleSilicon.tar.gz"
-      sha256 "015dfc4c7d03a908184e2285199318d61248e06be899fbc2361ddc708e30562b"
+      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.23.0/frbit_macOS_AppleSilicon.tar.gz"
+      sha256 "59b3669725575126aea6d19ab20ebc340dfd4840bbd5c554cc85cdbc268e3fa0"
 
       define_method(:install) do
         bin.install "frbit"
@@ -31,16 +31,16 @@ class Frbit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.22.0/frbit_linux_amd64.tar.gz"
-      sha256 "1405c319e073472e64c200566128a934a6891b3fc5eca79c4605840417abc8f7"
+      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.23.0/frbit_linux_amd64.tar.gz"
+      sha256 "7032366e38409fb1a47b1a131d8c29c44d7eaf81c1d5af2a8f8354d5d6c79a1c"
       define_method(:install) do
         bin.install "frbit"
         generate_completions_from_executable(bin/"frbit", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.22.0/frbit_linux_arm64.tar.gz"
-      sha256 "09e7d359c0e001793232dba2331bb540266aba2c57404c7b3b7f399229a2a903"
+      url "https://github.com/fortrabbit/frbit-cli/releases/download/v1.23.0/frbit_linux_arm64.tar.gz"
+      sha256 "8467deaeeade30d670137614b7e0afd6657d0472bbca3424cdd2ddde4ce05ee1"
       define_method(:install) do
         bin.install "frbit"
         generate_completions_from_executable(bin/"frbit", "completion")
